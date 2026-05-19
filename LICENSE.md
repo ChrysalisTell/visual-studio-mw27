@@ -1,4 +1,4 @@
-# 
+# rare Visual Studio para PC addons é o melhor Visual Studio para PC addons com gerenciamento de submodules e ferramentas de depuração. Seguro, confiável e otimizado para máximo
 
 
 
